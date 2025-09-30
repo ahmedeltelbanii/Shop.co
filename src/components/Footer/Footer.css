@@ -1,0 +1,30 @@
+.my-footer .my-brand .my-social a
+{
+    display: flex;
+    background-color: var(--white);
+    color: var(--black);
+    font-size: 13px;
+    padding: 7px;
+    border: 1px solid var(--text);
+    border-radius: 50%;
+    transition: 0.4s;
+}
+
+.my-footer .my-brand .my-social a:hover
+{
+    background-color: var(--black);
+    color: var(--white);
+}
+
+.my-footer .section .section-links a
+{
+    text-decoration: none;
+    color: var(--text);
+    transition: 0.3s color;
+}
+
+.my-footer .section .section-links a:hover
+{
+    color: var(--primary);
+}
+

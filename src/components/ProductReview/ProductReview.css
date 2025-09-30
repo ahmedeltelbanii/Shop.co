@@ -1,0 +1,11 @@
+.product-review .product-review-header .sort-dropdown .dropdown-btn
+{
+    background-color: var(--main) !important;
+    padding: 16px;
+    border-radius: 100px;
+}
+
+.write-review-btn:hover
+{
+    opacity: 0.95;
+}

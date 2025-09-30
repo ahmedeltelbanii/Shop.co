@@ -1,0 +1,80 @@
+/* Navbar */
+
+.my-navbar .my-links .link
+{
+    display: inline-block;
+    padding: 10px;
+    color: var(--black);
+    text-decoration: none;
+    width: max-content;
+    transition: 0.3s;
+    cursor: pointer;
+    background: none;
+}
+
+.my-navbar .my-links .link:hover,
+.my-navbar .my-links .link.active
+{
+    background-color: var(--main);
+}
+
+.my-navbar .my-links .my-categories .categorie a
+{
+    text-decoration: none;
+    font-size: 14px;
+    color: var(--text);
+    transition: 0.3s color;
+}
+
+.my-navbar .my-links .my-categories .categorie a:hover
+{
+    color: var(--primary);
+}
+
+.my-navbar .my-products a
+{
+    display: inline-block;
+    padding: 10px;
+    color: var(--black);
+    text-decoration: none;
+    width: max-content;
+    cursor: pointer;
+    background: none;
+    transition: 0.3s opacity;
+}
+
+.my-navbar .my-products a:hover
+{
+    opacity: 0.8;
+}
+
+/* Sidebar */
+
+.offcanvas .my-links .link
+{
+    padding: 10px;
+    color: var(--black);
+    text-decoration: none;
+    display: block;
+    cursor: pointer;
+    background: none;
+    transition: 0.3s background-color;
+}
+
+.offcanvas .my-links .link:hover
+{
+    background-color: var(--main);
+}
+
+.offcanvas .my-links .my-categories .categorie a
+{
+    text-decoration: none;
+    font-size: 14px;
+    color: var(--text);
+    transition: 0.3s color;
+}
+
+.offcanvas .my-links .my-categories .categorie a:hover
+{
+    color: var(--primary);
+}

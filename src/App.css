@@ -1,0 +1,36 @@
+@font-face {
+    font-family: 'integralcf';
+    src: url('./assets/fonts/Fontspring-DEMO-integralcf-bold.otf');
+}
+
+@font-face {
+    font-family: 'Satoshi';
+    src: url('./assets/fonts/Satoshi-Regular.otf');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Satoshi';
+    src: url('./assets/fonts/Satoshi-Bold.otf');
+    font-weight: 700;
+}
+
+:root
+{
+    --main: #F0F0F0;
+    --white: #fff;
+    --black: #000;
+    --text: #00000099;
+    --primary: #0d6efd;
+    --rate: #FFC633;
+    --discount-text: #FF3333;
+    --discount-background: #FF33331A;
+}
+
+body
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Satoshi' !important;
+}

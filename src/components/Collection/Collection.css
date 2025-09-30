@@ -1,0 +1,24 @@
+.collection .collection-view
+{
+    color: var(--black);
+    width: 200px;
+    transition: 0.4s;
+}
+
+.collection .collection-view:hover
+{
+    color: var(--white);
+    background-color: var(--black);
+}
+
+.collection .swiper-button-prev,
+.collection .swiper-button-next
+{
+    color: darkgray !important;
+}
+
+.collection .swiper-button-prev::after,
+.collection .swiper-button-next::after
+{
+    font-size: 30px !important;
+}

@@ -1,0 +1,25 @@
+.full-product .product-images .images img
+{
+  transition: 0.3s border;
+}
+
+.full-product .product-images .images img:hover
+{
+  border: 1px solid #000 !important;
+}
+
+.full-product .product-images .images .active
+{
+  border: 1px solid #000 !important;
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button
+{
+  -webkit-appearance: none;
+}
+
+.add-to-cart-btn:hover
+{
+  opacity: 0.95;
+}

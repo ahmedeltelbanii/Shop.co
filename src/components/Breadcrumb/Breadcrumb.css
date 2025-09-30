@@ -1,0 +1,11 @@
+.breadcrumb .breadcrumb-item a
+{
+    color: var(--black);
+    text-decoration: none;
+}
+
+.breadcrumb .breadcrumb-item a.active
+{
+    color: var(--text);
+    pointer-events: none;
+}
